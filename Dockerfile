@@ -1,4 +1,4 @@
-FROM ruby:4.0.10-alpine
+FROM ruby:4.1.0-alpine
 
 RUN apk upgrade --no-cache; \
     gem install jwt
